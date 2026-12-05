@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-04T10:49:24+09:00",
+ "generated_at": "2026-12-05T10:42:31+09:00",
  "latest": {
-  "naver": "2026-12-03",
-  "ably": "2026-12-04",
-  "oliveyoung": "2026-12-04",
-  "youtube": "2026-12-04"
+  "naver": "2026-12-04",
+  "ably": "2026-12-05",
+  "oliveyoung": "2026-12-05",
+  "youtube": "2026-12-05"
  },
  "brand_count": 1344,
  "method": {
-  "scored": 79,
+  "scored": 77,
   "signals": {
    "search": 0,
    "shopping": 0,
-   "rank": 67,
+   "rank": 65,
    "purchase": 37
   },
   "steps": {
@@ -22,8 +22,8 @@
   "event_floor": 278,
   "forecast": {
    "days": 14,
-   "origin": "2026-12-04",
-   "brands": 79,
+   "origin": "2026-12-05",
+   "brands": 77,
    "calendar": {
     "올영세일": {
      "in": 1.084,
@@ -35,12 +35,6 @@
     }
    },
    "upcoming": [
-    {
-     "name": "올영세일",
-     "start": "2026-11-29",
-     "end": "2026-12-05",
-     "expected": false
-    },
     {
      "name": "명절 연휴",
      "start": "2027-02-06",
