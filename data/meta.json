@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-18T10:51:41+09:00",
+ "generated_at": "2026-12-19T10:41:38+09:00",
  "latest": {
-  "naver": "2026-12-17",
-  "ably": "2026-12-18",
-  "oliveyoung": "2026-12-18",
-  "youtube": "2026-12-18"
+  "naver": "2026-12-18",
+  "ably": "2026-12-19",
+  "oliveyoung": "2026-12-19",
+  "youtube": "2026-12-19"
  },
  "brand_count": 1344,
  "method": {
-  "scored": 78,
+  "scored": 75,
   "signals": {
    "search": 0,
    "shopping": 0,
-   "rank": 66,
+   "rank": 64,
    "purchase": 45
   },
   "steps": {
@@ -22,12 +22,12 @@
   "event_floor": 280,
   "forecast": {
    "days": 14,
-   "origin": "2026-12-18",
-   "brands": 77,
+   "origin": "2026-12-19",
+   "brands": 74,
    "calendar": {
     "올영세일": {
      "in": 1.086,
-     "out": 0.945
+     "out": 0.946
     },
     "명절 연휴": {
      "in": 0.775,
